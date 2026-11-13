@@ -134,7 +134,7 @@
 
             <a
               class="btn btn-ghost price-btn"
-              href="https://app.acuityscheduling.com/schedule/8b7f3d65"
+              href="https://app.acuityscheduling.com/schedule/8b7f3d65/appointment/90038056/calendar/13690722"
               target="_blank"
               rel="noopener"
             >
@@ -171,7 +171,7 @@
 
             <a
               class="btn btn-primary price-btn"
-              href="https://app.acuityscheduling.com/schedule/8b7f3d65"
+              href="https://app.acuityscheduling.com/schedule/8b7f3d65/appointment/90038355/calendar/13690722"
               target="_blank"
               rel="noopener"
             >
@@ -204,7 +204,7 @@
 
             <a
               class="btn btn-ghost price-btn"
-              href="https://app.acuityscheduling.com/schedule/8b7f3d65"
+              href="https://app.acuityscheduling.com/schedule/8b7f3d65/appointment/90038478/calendar/13690722"
               target="_blank"
               rel="noopener"
             >
