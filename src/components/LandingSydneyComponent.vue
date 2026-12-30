@@ -61,9 +61,9 @@
 
         <a
           class="booklink"
-    href="https://app.acuityscheduling.com/schedule/8b7f3d65" target="_blank" rel="noopener"
+    href="https://shop.irisandlight.ai" target="_blank" rel="noopener"
         >
-          Book a Session
+          Shop Prints & Frames
         </a>
 
       </div>
@@ -101,12 +101,14 @@
 
           <div class="herobtns">
 
-            <a
-              class="herobtn"
-    href="https://app.acuityscheduling.com/schedule/8b7f3d65" target="_blank" rel="noopener"
-            >
-              Book Your Iris Session
-            </a>
+<a
+  class="herobtn"
+  href="https://shop.irisandlight.ai"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  Visit the online shop
+</a>
 
             <a
               class="herobtn"
@@ -121,9 +123,9 @@
             <p class="reviews">
               <span class="stars">★★★★★</span> 5.0 from +40 Google reviews
             </p>
-            <p class="level1">             
-              📍 Level 1, Westfield Miranda
-            </p>
+<p class="level1">
+  Next Sydney pop-up location coming soon.
+</p>
           </div>
 
         </div>
@@ -423,103 +425,53 @@
     </section>
 
 
-    <!-- LOCATION -->
-    <section id="location" class="location">
 
-      <h2>VISIT OUR SYDNEY STUDIO</h2>
+<section id="location" class="location">
 
-      <div class="sydney-location">
+  <h2>FIND OUR MOBILE STUDIO</h2>
 
-        <div class="sydney-location-image">
+  <p>
+    Our Miranda pop-up has finished. Thank you to everyone
+    who visited. Our next Sydney location is coming soon.
+    You can still order wall art and jewellery online.
+  </p>
 
-          <iframe
-            class="map"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1653.1670186606373!2d151.09958153105515!3d-34.035301546631395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12c79b5339a089%3A0xcecbac0ed1c0d4d6!2sWestfield%20Miranda!5e0!3m2!1ses!2ses!4v1783678156730!5m2!1ses!2ses"
-            width="100%"
-            height="600"
-            style="border:0;"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-          ></iframe>
+  <a
+    class="location-btn"
+    href="https://shop.irisandlight.ai"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Visit the online shop
+  </a>
 
-        </div>
-
-        <div class="sydney-location-info">
-
-          <h3>
-            Iris & Light — Miranda, Sydney
-          </h3>
-
-          <p>
-            <strong>Address</strong><br>
-            Level 1, Westfield Miranda,
-            600 Kingsway, Miranda NSW 2228
-          </p>
-
-          <p>
-            <strong>Phone</strong><br>
-            0499 242 420
-          </p>
-
-          <p>
-            <strong>Email</strong><br>
-            hello@irisandlight.ai
-          </p>
-
-          <p>
-            <strong>Hours</strong><br>
-Mon-Friday 9:30am - 6pm <br>
-Sat - Sun 10am -6pm <br>
-Thursday - Open for late night shopping
-          </p>
-
-          <a
-            class="location-btn"
-            href="https://maps.app.goo.gl/rkc4RKQp4wyE7GW96"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            See Location
-          </a>
-
-        </div>
-
-      </div>
-
-    </section>
+</section>
 
 
-    <!-- FINAL CTA -->
-    <section class="sydney-final-cta">
 
-      <h2>BOOK YOUR IRIS SESSION IN SYDNEY</h2>
 
-      <p>
-        Singles, couples, families and friends —
-        appointments and walk-ins welcome at our
-        Westfield Miranda studio.
-      </p>
+<section class="sydney-final-cta">
 
-      <div class="herobtns">
+  <h2>EXPLORE OUR IRIS ARTWORK</h2>
 
-        <a
-          class="herobtn"
-    href="https://app.acuityscheduling.com/schedule/8b7f3d65" target="_blank" rel="noopener"
-        >
-          Book Your Iris Session
-        </a>
+  <p>
+    Discover personalised iris photography, wall art
+    and jewellery. You can continue ordering online.
+  </p>
 
-        <a
-          class="herobtn"
-          href="tel:0499242420"
-        >
-          Call 0499 242 420
-        </a>
+  <div class="herobtns">
+    <a
+      class="herobtn"
+      href="https://shop.irisandlight.ai"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Visit the online shop
+    </a>
+  </div>
 
-      </div>
+</section>
 
-    </section>
 
 
     <!-- FOOTER -->
@@ -560,11 +512,9 @@ Thursday - Open for late night shopping
 
   </div>
 
-  <BookSessionBtn />
 
 </template>
 <script>
-import BookSessionBtn from "./BookSessionBtn.vue"
 
 import sydneyHero from "../assets/iris-photography-sydney-hero.webp"
 
@@ -580,10 +530,6 @@ import { useHead } from "@unhead/vue"
 
 export default {
 
-  components: {
-    BookSessionBtn
-  },
-
   setup() {
 
 useHead({
@@ -592,8 +538,7 @@ useHead({
   meta: [
     {
       name: "description",
-      content:
-        "Iris & Light creates high-resolution iris photography and personalised eye artwork for individuals, couples and families in Sydney. Visit our Miranda studio."
+  content: "Iris & Light creates high-resolution iris photography and personalised eye artwork for individuals, couples and families in Sydney. Next pop-up location coming soon."
     },
     {
       name: "robots",
@@ -606,8 +551,7 @@ useHead({
     },
     {
       property: "og:description",
-      content:
-        "High-resolution iris photography and personalised eye artwork for individuals, couples and families at our Sydney studio in Miranda."
+  content: "Iris & Light creates high-resolution iris photography and personalised eye artwork for individuals, couples and families in Sydney. Next pop-up location coming soon."
     },
     {
       property: "og:type",
@@ -998,92 +942,6 @@ useHead({
     },
 
 
-    // =======================================================
-    // SEO — LOCAL BUSINESS STRUCTURED DATA
-    // =======================================================
-
-    setStructuredData() {
-
-      const existing =
-        document.getElementById(
-          "sydney-structured-data"
-        )
-
-      if (existing) {
-        existing.remove()
-      }
-
-
-      const script =
-        document.createElement("script")
-
-      script.id =
-        "sydney-structured-data"
-
-      script.type =
-        "application/ld+json"
-
-
-      script.textContent =
-        JSON.stringify({
-
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://irisandlight.ai/sydney#localbusiness",
-  "name": "Iris & Light — Miranda, Sydney",
-  "url": "https://irisandlight.ai/sydney",
-  "telephone": "+61499242420",
-  "email": "hello@irisandlight.ai",
-  "priceRange": "$79-$420+",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Level 1, Westfield Miranda, 600 Kingsway",
-    "addressLocality": "Miranda",
-    "addressRegion": "NSW",
-    "postalCode": "2228",
-    "addressCountry": "AU"
-  },
-  "parentOrganization": {
-    "@type": "Organization",
-    "name": "Iris & Light",
-    "url": "https://irisandlight.ai/"
-  },
-
-          "openingHoursSpecification": [
-
-  {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Friday"
-    ],
-    "opens": "09:30",
-    "closes": "18:00"
-  },
-
-  {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Saturday",
-      "Sunday"
-    ],
-    "opens": "10:00",
-    "closes": "18:00"
-  },
-
-
-          ],
-
-        })
-
-
-      document.head.appendChild(
-        script
-      )
-
-    },
 
 
     // =======================================================
@@ -1336,8 +1194,6 @@ useHead({
     // -------------------------------------------------------
     // SEO
     // -------------------------------------------------------
-
-    this.setStructuredData()
 
     this.setFAQStructuredData()
 

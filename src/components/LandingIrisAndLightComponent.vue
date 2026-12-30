@@ -18,8 +18,7 @@
   Prices
 </a><a class="navlink" @click.prevent="scrollToSection('contact')">Contact Us</a>
 <a class="navlink" @click.prevent="scrollToSection('location')">Find Us</a>
-<a class="navlink1" href="https://shop.irisandlight.ai" target="blank">Shop Prints & Frames</a>
-<a class="booklink" @click.prevent="scrollToSection('booking')">Book a Session</a>        
+<a class="navlink1" href="https://shop.irisandlight.ai" target="_blank">Shop Prints & Frames</a>
     </div>
 </nav>
     <header class="header">
@@ -40,8 +39,14 @@
             <H3>TURN YOUR IRIS INTO STUNNING <br>PERSONALISED ARTWORK</H3>
             <div class="herobtns">
                 <a class="herobtn" @click.prevent="scrollToSection('samples')">See Samples</a>
-                <a class="herobtn" @click.prevent="scrollToSection('booking')">Book a Session</a>
-            </div>
+<a
+  class="herobtn"
+  href="https://shop.irisandlight.ai"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  Visit the online shop
+</a>            </div>
         </div>
         </div>
     </header>
@@ -197,41 +202,7 @@
   </div>
 </section>
 
-    <section id="booking" class="booking">
-      <h1>BOOK YOUR SESSION</h1>
-      <p>Come and visit us, choose your iris experience, and immerse yourself in a unique artistic journey. Discover the remarkable details of your iris and transform them into a stunning masterpiece that celebrates your individuality.</p>
-<div class="form">
 
-<a
-  class="booking-cards"
-    target="_blank"
-  rel="noopener noreferrer"
-  @click="trackBooking"
->    <div class="booking-card">
-      <img class="booking-img" src="../icons/single-iris.svg" alt="">
-      <h3>Single Iris Portrait Experience</h3>
-      <a class="confirm-btn" href="https://app.acuityscheduling.com/schedule/8b7f3d65/appointment/90038056/calendar/13690722" target="blank">Book</a>
-    </div>
-        <div class="booking-card">
-      <img class="booking-img" src="../icons/couple-iris.svg" alt="">
-      <h3>Couples Iris Artwork Experience</h3>
-      <a class="confirm-btn" href="https://app.acuityscheduling.com/schedule/8b7f3d65/appointment/90038355/calendar/13690722" target="blank">Book</a>
-    </div>
-        <div class="booking-card">
-      <img class="booking-img" src="../icons/family-iris.svg" alt="">
-      <h3>Family Iris Artwork Experience</h3>
-      <a class="confirm-btn" href="https://app.acuityscheduling.com/schedule/8b7f3d65/appointment/90038478/calendar/13690722" target="blank">Book</a>
-    </div>
-        <div class="booking-card">
-      <img class="booking-img" src="../icons/vip-iris.svg" alt="">
-      <h3>VIP Private Iris Session</h3>
-      <a class="confirm-btn" href="https://app.acuityscheduling.com/schedule/8b7f3d65/appointment/90038056/calendar/13690722" target="blank">Book</a>
-    </div>
-  </a>
-
-</div>
-
-    </section>
 
 <section id="contact" class="contact">
   <h1>CONTACT US</h1>
@@ -298,29 +269,26 @@
 </form>
 </section>
 
-    <section id="location" class="location">
-      <h1>FIND OUR MOBILE STUDIO</h1>
-      <p>📍 Miranda Westfield - Right below the Apple Store — follow the stairs down to our studio. <br>
-      📧 hello@irisandlight.ai <br> <br>
-      🕒 Mon, Tue & Wed 09:30 am – 06:00 pm<br>
-      Fri 09:30 am – 07:00 pm <br>
-      Sat & Sun 10:00 am – 06:00 pm</p>
-      <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1653.1670186606373!2d151.09958153105515!3d-34.035301546631395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12c79b5339a089%3A0xcecbac0ed1c0d4d6!2sWestfield%20Miranda!5e0!3m2!1ses!2ses!4v1783678156730!5m2!1ses!2ses" 
-      width="100%"
-      height="450"
-      style="border:0;
-      " allowfullscreen=""
-      loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
-<a 
-  class="location-btn"
-  href="https://maps.app.goo.gl/rkc4RKQp4wyE7GW96"
-  target="_blank"
->
-  See location
-</a>
-    </section>
+
+<section id="location" class="location">
+  <h1>FIND OUR MOBILE STUDIO</h1>
+
+  <p>
+    Our Miranda pop-up has finished. Thank you to everyone
+    who visited. Our next Sydney location is coming soon.
+    You can still order wall art and jewellery online.
+  </p>
+
+  <a
+    class="location-btn"
+    href="https://shop.irisandlight.ai"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Visit the online shop
+  </a>
+</section>
+
     <section id="footer" class="footer">
       <div class="text"><p>© 2026 Iris & Light. All rights reserved.
 <br> - <br>Iris & Light is operated by Sociabl Pty Ltd (ABN 42 684 648 011).</p></div>
@@ -344,7 +312,6 @@
 </div>
     </section>
  </div>
- <BookSessionBtn/>
 </template>
 
 <script>
@@ -386,13 +353,7 @@ import prices14 from "../assets/prices14.jpg"
 import prices15 from "../assets/prices15.jpg"
 import prices16 from "../assets/prices15B.jpg"
 
-import BookSessionBtn from "./BookSessionBtn.vue"
-
 export default {
-
-  components: {
-    BookSessionBtn
-  },
 
   data() {
     return {
@@ -754,11 +715,6 @@ options: [
       }
     },
 
-      trackBooking() {
-    if (window.fbq) {
-      window.fbq('track', 'Lead')
-    }
-  },
 
     async submitForm() {
   const form = this.$refs.contactForm;
