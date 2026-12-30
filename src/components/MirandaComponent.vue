@@ -51,7 +51,7 @@
 
         <img
           class="hero-image"
-          src="https://www.irisandlight.ai/assets/hero-dust-dissolve-LmATc-lC.jpg"
+          src="../images/hero-dust-dissolve.jpg"
           alt="Close-up macro photograph of an iris"
         >
       </section>
