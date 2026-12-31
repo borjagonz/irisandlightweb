@@ -2531,7 +2531,7 @@ answer: "Bookings are closed while we move to our next Sydney location. Follow u
     font-size: 32px;
 
     margin:
-      100px 30px 10px;
+      40px 30px 10px;
   }
 
   .hero h3 {
