@@ -458,7 +458,7 @@ image: prices5,
 title: "Necklaces",
 options: [
 { size: "Stainless Steel Small", price: "$120" },
-{ size: "Stainless Steel Large", price: "$150" },
+{ size: "Stainless Steel Large", price: "$149" },
 { size: "Sterling Silver Small", price: "$330" },
 { size: "Sterling Silver Large", price: "$380" },
 { size: "Blue & White Zirconia Pendant", price: "$249" },
@@ -471,7 +471,7 @@ title: "Bracelets & Accessories",
 options: [
 { size: "Leather Wrap Bracelet", price: "$190" },
 { size: "Milanese Rope Bracelet", price: "$120" },
-{ size: "Iris Charm Bracelet", price: "$130" },
+{ size: "Iris Charm Bracelet", price: "$150" },
 { size: "Personalised Iris Cufflinks", price: "$140" },
 { size: "Personal Iris Key Chain", price: "$90" },
 { size: "Double Iris Key Chain", price: "$110" }

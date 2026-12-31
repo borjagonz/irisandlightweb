@@ -121,7 +121,7 @@
 
           <div class="hero-proof">
             <p class="reviews">
-              <span class="stars">★★★★★</span> 5.0 from +40 Google reviews
+              <span class="stars">★★★★★</span> 5.0 from 60 Google reviews
             </p>
 <p class="level1">
   Next Sydney pop-up location coming soon.
@@ -641,7 +641,7 @@ useHead({
           features: [
             "Iris capture",
             "Artistic editing",
-            "Digital artwork"
+            "Print"
           ]
         },
 
@@ -661,7 +661,7 @@ useHead({
         {
           label: "WALL ART",
           title: "Square Acrylic",
-          price: "From $420",
+          price: "From $460",
           image: sydneyWallArtTile,
 
           features: [
@@ -682,7 +682,7 @@ useHead({
 
         {
           name: "Digital File",
-          price: "From $79"
+          price: "From $89"
         },
 
         {
@@ -692,7 +692,7 @@ useHead({
 
         {
           name: "Wall Art",
-          price: "From $420"
+          price: "From $395"
         },
 
         {
@@ -710,18 +710,18 @@ useHead({
       testimonials: [
 
         {
-          name: "Google Customer",
-          text: "Beautiful experience and an incredible final artwork."
+          name: "Stella B.",
+          text: "Omg I am so thrilled - I’ve got this beautiful piece now up on my wall, the finish is superb, delivery was so easy, very prompt, straight to my door. It makes the room, would definitely recommend!!"
         },
 
         {
-          name: "Google Customer",
-          text: "The detail captured in the iris was amazing."
+          name: "Jade",
+          text: "Such a cool experience. Process was quick and easy, will be recommending everyone I know if they need gifts for a loved one or just want an amazing keepsake."
         },
 
         {
-          name: "Google Customer",
-          text: "Such a unique experience for the whole family."
+          name: "Queen C",
+          text: "HIGHLY RECOMMEND Iris and Light. John is friendly and professional. The process is fast and easy Quality product in hand within the hour..Unreal. The quality and detail is Amazing. This is a personalised forever piece. I never leave a review. I had to I LOVE LOVE  LOVE Everything about this product"
         }
 
       ],
@@ -735,9 +735,7 @@ useHead({
 
         {
           question: "How much does iris photography cost in Sydney?",
-          answer:
-            "Individual sessions start from $79 for a digital file. Couples packages start from $158 for two eyes with digital design work, with each additional family member’s eye at $59."
-        },
+answer: "Individual sessions start from $79 for a print or $89 for a digital file. Couples packages start from $158 for two eyes with digital design work, with each additional family member’s eye at $59."        },
 
         {
           question: "How long does a session take?",
@@ -747,9 +745,7 @@ useHead({
 
         {
           question: "How long until I receive my artwork?",
-          answer:
-            "Digital files are typically ready the same day. Wall art and feature pieces take 7–10 business days."
-        },
+answer: "Digital files are typically ready the same day. Wall art is made to order, so please allow 10–21 business days for it to arrive."        },
 
         {
           question: "Can children have their iris photographed?",
@@ -771,8 +767,7 @@ useHead({
 
         {
           question: "Do you take walk-ins, or do I need to book?",
-          answer:
-            "Both appointments and walk-ins are welcome, subject to availability."
+answer: "Bookings are closed while we move to our next Sydney location. Follow us on Instagram to hear when they reopen. Already have your iris photo? You can still order wall art at shop.irisandlight.ai."
         }
 
       ]
@@ -994,7 +989,7 @@ useHead({
                   "Answer",
 
                 "text":
-                  "Individual sessions start from $79 for a digital file. Couples packages start from $158 for two eyes with digital design work, with each additional family member’s eye at $59."
+                  "Individual sessions start from $79 for a print. Couples packages start from $158 for two eyes with digital design work, with each additional family member’s eye at $59."
 
               }
 
